@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="332" viewBox="0 0 860 332" role="img" aria-labelledby="title desc">
+  <title id="title">Development profile</title>
+  <desc id="desc">Areas of development, game recompilation, computational experiments and technology stack.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#a3a3a3" opacity=".11"/></pattern>
+  </defs>
+  <rect x=".5" y=".5" width="859" height="331" rx="4" fill="#0c0d0f" stroke="#303236"/>
+  <rect x="529" y="57" width="305" height="237" fill="url(#grid)"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="26" y="30" font-size="12" fill="#b7b7b7">~ / development</text>
+    <text x="834" y="30" font-size="10" fill="#77797c" text-anchor="end" letter-spacing="1.6">INDEX</text>
+    <path d="M26 44H834 M508 64V286 M26 299H834" stroke="#303236"/>
+    <text x="26" y="75" font-size="11" letter-spacing="1.4" fill="#85868a">$ ls ./projects</text>
+    <g font-size="14" fill="#dedede">
+      <text x="26" y="108" fill="#77797c">01</text><text x="62" y="108">Automation &amp; internal systems</text>
+      <text x="26" y="140" fill="#77797c">02</text><text x="62" y="140">Web apps, APIs &amp; dashboards</text>
+      <text x="26" y="172" fill="#77797c">03</text><text x="62" y="172">Remote access &amp; infrastructure</text>
+      <text x="26" y="204" fill="#77797c">04</text><text x="62" y="204">Security &amp; file utilities</text>
+      <text x="26" y="236" fill="#77797c">05</text><text x="62" y="236">Game recompilation</text>
+      <text x="26" y="268" fill="#77797c">06</text><text x="62" y="268">Algorithms &amp; simulations</text>
+    </g>
+    <text x="532" y="75" font-size="11" letter-spacing="1.4" fill="#85868a">$ cat ./stack</text>
+    <g font-size="12" fill="#d8d8d8">
+      <text x="532" y="101" font-size="10" letter-spacing="1.6" fill="#85868a">LANGUAGES</text>
+      <text x="532" y="120">C++ / Python / JavaScript</text>
+      <text x="532" y="138">TypeScript / PHP / Shell</text>
+      <text x="532" y="156">PowerShell / HTML / CSS</text>
+      <text x="532" y="183" font-size="10" letter-spacing="1.6" fill="#85868a">SYSTEMS</text>
+      <text x="532" y="202">Linux / Windows / Containers</text>
+      <text x="532" y="220">Networking / Virtualization</text>
+      <text x="532" y="247" font-size="10" letter-spacing="1.6" fill="#85868a">RUNTIME &amp; DATA</text>
+      <text x="532" y="266">Node.js / SQL / SQLite</text>
+    </g>
+    <text x="26" y="319" font-size="12" fill="#b7b7b7">$</text>
+    <rect x="42" y="309" width="7" height="12" fill="#b7b7b7"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.2s" repeatCount="indefinite"/></rect>
+    <text x="834" y="319" font-size="10" fill="#77797c" text-anchor="end">EOF</text>
+  </g>
+</svg>
